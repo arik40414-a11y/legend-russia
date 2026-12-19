@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arik40414-a11y.github.io/legend-russia/sitemap.xml
