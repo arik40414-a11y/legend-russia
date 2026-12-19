@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Зимняя ночь с костром">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070c1c"/>
+      <stop offset="0.55" stop-color="#16213f"/>
+      <stop offset="1" stop-color="#45253c"/>
+    </linearGradient>
+    <radialGradient id="resplandor" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9a3c" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nieve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf2ff"/>
+      <stop offset="1" stop-color="#9cb2d4"/>
+    </linearGradient>
+    <linearGradient id="fuego" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff3d00"/>
+      <stop offset="0.5" stop-color="#ff9e00"/>
+      <stop offset="1" stop-color="#ffe6a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#cielo)"/>
+  <g fill="#ffffff" opacity="0.85">
+    <circle cx="80" cy="70" r="1.6"/><circle cx="190" cy="130" r="1.2"/><circle cx="310" cy="60" r="1.8"/>
+    <circle cx="430" cy="150" r="1.3"/><circle cx="540" cy="90" r="1.5"/><circle cx="660" cy="50" r="1.2"/>
+    <circle cx="790" cy="120" r="1.7"/><circle cx="910" cy="70" r="1.3"/><circle cx="1040" cy="140" r="1.6"/>
+    <circle cx="1140" cy="60" r="1.4"/><circle cx="140" cy="230" r="1.1"/><circle cx="990" cy="250" r="1.2"/>
+    <circle cx="360" cy="210" r="1"/><circle cx="720" cy="220" r="1.1"/>
+  </g>
+  <g fill="#dce8ff" opacity="0.55">
+    <circle cx="60" cy="180" r="2.2"/><circle cx="250" cy="300" r="2"/><circle cx="470" cy="270" r="2.4"/>
+    <circle cx="600" cy="180" r="2"/><circle cx="860" cy="310" r="2.2"/><circle cx="1080" cy="200" r="2"/>
+  </g>
+  <ellipse cx="720" cy="455" rx="330" ry="140" fill="url(#resplandor)"/>
+  <path d="M0 470 Q 160 405 330 452 T 700 438 T 1200 455 L1200 600 L0 600Z" fill="url(#nieve)"/>
+  <g fill="#12203a">
+    <path d="M90 452 l26 -86 l26 86z"/><path d="M170 456 l20 -66 l20 66z"/>
+    <path d="M1010 452 l28 -94 l28 94z"/><path d="M1090 458 l20 -70 l20 70z"/>
+  </g>
+  <g fill="#e6efff" opacity="0.8">
+    <path d="M116 395 q10 -14 20 0 q-10 -5 -20 0z"/><path d="M1038 385 q11 -15 22 0 q-11 -6 -22 0z"/>
+  </g>
+  <g fill="#3a2a2c">
+    <rect x="678" y="452" width="100" height="12" rx="6" transform="rotate(-12 728 458)"/>
+    <rect x="676" y="452" width="100" height="12" rx="6" transform="rotate(12 726 458)"/>
+  </g>
+  <path d="M728 452 C 700 420 712 398 726 380 C 724 404 738 408 734 388 C 760 414 766 438 744 452 Z" fill="url(#fuego)"/>
+  <path d="M728 452 C 714 432 720 416 730 404 C 730 418 740 420 738 408 C 752 424 754 440 742 452 Z" fill="#ffe9a8" opacity="0.9"/>
+  <g fill="#ffb457" opacity="0.9">
+    <circle cx="690" cy="398" r="2.5"/><circle cx="764" cy="382" r="2"/><circle cx="710" cy="360" r="1.8"/><circle cx="780" cy="420" r="2.2"/>
+  </g>
+</svg>

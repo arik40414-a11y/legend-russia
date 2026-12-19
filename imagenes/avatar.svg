@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Пустая аватарка">
+  <circle cx="40" cy="40" r="40" fill="#1b2947"/>
+  <circle cx="40" cy="30" r="14" fill="#8ea6c8"/>
+  <path d="M12 74c3-16 14-24 28-24s25 8 28 24z" fill="#8ea6c8"/>
+  <circle cx="40" cy="40" r="38" fill="none" stroke="#ffb457" stroke-opacity="0.45" stroke-width="2"/>
+</svg>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Форум Legend Russia временно недоступен.">
+<meta name="theme-color" content="#0b1020">
+<title>Форум временно недоступен — Legend Russia</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<svg class="defs-fuego" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="degrade-fuego" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff2d00"/><stop offset="0.55" stop-color="#ff8f00"/><stop offset="1" stop-color="#ffe7a3"/>
+    </linearGradient>
+    <symbol id="forma-llama" viewBox="0 0 100 180">
+      <path fill="url(#degrade-fuego)" d="M50 178C18 178 2 152 12 122 20 98 40 84 42 52c14 14 20 30 18 48 12-8 18-22 16-38 18 22 24 50 14 76-8 22-22 40-40 40z"/>
+      <path fill="#ffe9a8" opacity=".75" d="M50 174c-15 0-23-15-17-30 4-12 14-20 15-38 9 10 13 20 11 31 8-5 11-12 10-20 8 14 9 31 3 43-5 10-13 14-22 14z"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="fuego-lados" aria-hidden="true">
+  <div class="plamia izquierda">
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+  </div>
+  <div class="plamia derecha">
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+    <svg class="llama" viewBox="0 0 100 180"><use href="#forma-llama"/></svg>
+  </div>
+</div>
+<div class="nieve" id="nieve" aria-hidden="true"></div>
+
+<header class="cabecera">
+  <a class="marca" href="index.html">
+    <svg class="marca-icono" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ff9e2c" d="M13 2c1 5-4 6-4 11a3 3 0 0 0 6 0c0-3-2-4-2-7 4 3 5 6 5 9a8 8 0 1 1-16 0c0-6 7-9 11-13z"/></svg>
+    <span>Legend Russia</span>
+  </a>
+  <span class="estado-pill">в разработке</span>
+  <button class="menu-boton" aria-label="Меню" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a href="index.html">Главная</a>
+    <a href="index.html#skachat">Скачать</a>
+    <a href="informacja.html">Информация</a>
+  </nav>
+  <div class="puntos">
+    <button class="puntos-boton" id="puntos-boton" aria-label="Ещё" aria-expanded="false">···</button>
+    <div class="puntos-menu" id="puntos-menu">
+      <a id="punto-registro" href="registracia.html">Регистрация</a>
+      <a id="punto-perfil" href="profile.html" hidden>Мой профиль</a>
+      <a id="punto-admin" href="profile.html#admin" hidden>Панель создателя</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="bloque central">
+    <p class="insignia">Скоро</p>
+    <h2>Форум временно недоступен</h2>
+    <p>Мы перестраиваем форум. Загляни сюда позже — как только всё будет готово, он вернётся.</p>
+    <a class="boton" href="index.html">На главную</a>
+  </section>
+</main>
+
+<footer class="pie"><p>© <span data-anio></span> Legend Russia · Огонь и снег</p></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
